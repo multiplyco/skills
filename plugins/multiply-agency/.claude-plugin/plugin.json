@@ -1,0 +1,18 @@
+{
+  "name": "multiply-agency",
+  "version": "0.2.2",
+  "description": "Agency skills for client work: client profiles, brief sharpening, pitch prep, creative precedents, idea testing against campaigns and award winners, client feedback and scope, and award entries. Work on their own; better with the multiply plugin connected.",
+  "author": {
+    "name": "Multiply",
+    "url": "https://multiply.co"
+  },
+  "homepage": "https://multiply.co",
+  "license": "MIT",
+  "keywords": [
+    "agency",
+    "brief",
+    "pitch",
+    "awards",
+    "client management"
+  ]
+}
